@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rudderdeck/freemius-mcp",
+  "title": "Freemius MCP Server",
+  "description": "Freemius Developer API MCP server: products, plans, payments, subscriptions, licenses, and reviews.",
+  "websiteUrl": "https://rudderdeck.com/mcp/freemius",
+  "repository": {
+    "url": "https://github.com/RudderDeck/freemius-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/RudderDeck/freemius-mcp/releases/download/v1.0.0/freemius-mcp.mcpb",
+      "fileSha256": "9ab7ef40a6c0114564bd535a0c8364a9cd849f0d89cb18071b6abf13621289e7",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FREEMIUS_DEVELOPER_ID",
+          "description": "Numeric Freemius Developer ID.",
+          "isSecret": false,
+          "isRequired": false
+        },
+        {
+          "name": "FREEMIUS_PUBLIC_KEY",
+          "description": "Freemius Developer public key (starts with pk_).",
+          "isSecret": false,
+          "isRequired": false
+        },
+        {
+          "name": "FREEMIUS_SECRET_KEY",
+          "description": "Freemius Developer secret key (starts with sk_).",
+          "isSecret": true,
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
