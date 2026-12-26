@@ -1,0 +1,18 @@
+{
+  "name": "freemius",
+  "displayName": "Freemius",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and Antigravity plugin for the Freemius Developer REST API: products, plans, payments, subscriptions, licenses, and customer reviews with multi-account Keychain profiles and HMAC-SHA256 signing.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "RudderDeck",
+    "url": "https://rudderdeck.com"
+  },
+  "homepage": "https://rudderdeck.com/mcp/freemius",
+  "repository": "https://github.com/RudderDeck/freemius-mcp",
+  "suggestedPrompts": [
+    "List my configured Freemius developer accounts and products",
+    "Show recent payments, active subscriptions, and license activations for my plugin",
+    "Read the latest customer reviews and ratings for my product"
+  ]
+}

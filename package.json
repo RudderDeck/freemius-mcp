@@ -1,0 +1,42 @@
+{
+  "name": "freemius-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and Antigravity plugin for the Freemius Developer REST API: products, pricing plans, payments, subscriptions, licenses, and customer reviews with HMAC-SHA256 signing.",
+  "type": "module",
+  "bin": {
+    "freemius-mcp": "./server/index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "freemius",
+    "wordpress",
+    "saas",
+    "subscriptions",
+    "licenses",
+    "antigravity",
+    "claude",
+    "cursor"
+  ],
+  "author": {
+    "name": "RudderDeck",
+    "url": "https://rudderdeck.com"
+  },
+  "homepage": "https://rudderdeck.com/mcp/freemius",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RudderDeck/freemius-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RudderDeck/freemius-mcp/issues"
+  },
+  "license": "MIT"
+}

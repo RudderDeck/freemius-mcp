@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "api": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "FREEMIUS_DEVELOPER_ID": "${FREEMIUS_DEVELOPER_ID}",
+        "FREEMIUS_PUBLIC_KEY": "${FREEMIUS_PUBLIC_KEY}",
+        "FREEMIUS_SECRET_KEY": "${FREEMIUS_SECRET_KEY}"
+      },
+      "variables": [
+        {
+          "name": "FREEMIUS_DEVELOPER_ID",
+          "title": "Freemius Developer ID",
+          "description": "Your numeric Freemius Developer ID from Developer Dashboard > Settings."
+        },
+        {
+          "name": "FREEMIUS_PUBLIC_KEY",
+          "title": "Freemius Developer Public Key",
+          "description": "Your Freemius Developer public key (starts with pk_)."
+        },
+        {
+          "name": "FREEMIUS_SECRET_KEY",
+          "title": "Freemius Developer Secret Key",
+          "description": "Your Freemius Developer secret key (starts with sk_). Signed locally with HMAC-SHA256 per request."
+        }
+      ]
+    }
+  }
+}
